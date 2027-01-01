@@ -1,6 +1,6 @@
 # Byte-compiled / optimized / DLL files
 __pycache__/
-*.py[codz]
+*.py[cod]
 *$py.class
 
 # C extensions
@@ -221,3 +221,22 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Datasets & raw traffic captures
+data/
+*.csv
+*.parquet
+*.pcap
+*.pcapng
+
+# Model weights, checkpoints & serialized artifacts
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.onnx
+*.joblib
+*.pkl
+*.ckpt
+*.safetensors
+
