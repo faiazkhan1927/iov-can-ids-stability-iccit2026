@@ -19,12 +19,16 @@ This repository holds the research code and reproducibility notes for evaluating
 - Relationship between classification granularity and explanation consistency
 
 ## Technologies
-- Python, NumPy, pandas
-- scikit-learn, XGBoost, SHAP
-- TensorFlow *(add if ANN scripts are included in this repo)*
+- Python, NumPy, pandas, SciPy
+- scikit-learn, XGBoost, SHAP, Matplotlib
+
 
 ## Repository Contents
-*Code, environment specs, and reproduction commands will be added as the repository is prepared for public release. Raw CAN/IoV datasets are not redistributed here.*
+- `src/preprocessing.py` — CICIoV2024 binary dataset loading, train/test split, and preprocessing pipeline
+- `src/train_eval.py` — Logistic Regression, Random Forest, and XGBoost training and evaluation
+- `src/shap_srss.py` — Multi-seed SHAP rankings, beeswarm plot export, and SRSS stability calculation
+- `requirements.txt` — Python dependencies for the current binary pipeline
+- Raw CAN/IoV datasets (`CICIoV2024`, `HCRL`, `AutoHack 2025`), local paths, and the IEEE camera-ready PDF are not redistributed here.
 
 ## Citation
 ```bibtex
