@@ -6,7 +6,7 @@ Research implementation accompanying our paper presented at the **IEEE Internati
 **A Dual-Lens Evaluation of Machine-Learning-Based IoV/CAN Intrusion Detection: Predictive Performance and Explanation Stability**  
 M. F. H. Khan and M. M. Elahi  
 IEEE International Conference on Computer and Information Technology (ICCIT 2026), Cox's Bazar, Bangladesh, December 18–20, 2026.  
-**Status:** Oral presentation completed; awaiting IEEE Xplore indexing.
+**Status:** Awaiting IEEE Xplore indexing.
 
 ## Overview
 This repository holds the research code and reproducibility notes for evaluating machine-learning-based intrusion detection in automotive Controller Area Network (CAN) communications, pairing predictive performance with explanation stability.
